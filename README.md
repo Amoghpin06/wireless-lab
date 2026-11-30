@@ -1,4 +1,4 @@
-# Wireless Lab: Networking, Security, Sensing and 5G on a Zero Budget
+# Wireless Lab: Networking, Security, Sensing and 5G
 
 A 30-day hands-on lab built from one ESP32, a Windows PC, an Ubuntu PC and an Android phone.
 No extra hardware purchased.
