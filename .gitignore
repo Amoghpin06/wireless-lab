@@ -34,3 +34,7 @@ data/raw/
 .idea/
 .DS_Store
 Thumbs.db
+
+# SSH keys
+id_*
+*SSH-ID*
