@@ -1,4 +1,4 @@
-# ESP-IDF build output and config (sdkconfig holds your Wi-Fi password!)
+# ESP-IDF build output and config
 build/
 sdkconfig
 sdkconfig.old
@@ -18,7 +18,7 @@ secrets/
 *.pcapng
 *.cap
 
-# Python / ML
+# Python / ML 	
 __pycache__/
 .venv/
 *.pyc
