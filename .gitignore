@@ -1,0 +1,36 @@
+# ESP-IDF build output and config (sdkconfig holds your Wi-Fi password!)
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Secrets and keys (Week 2 TLS certs, signing keys)
+*.pem
+*.key
+*.crt
+*.csr
+.env
+secrets/
+
+# Packet captures can contain your network's traffic; share screenshots instead
+*.pcap
+*.pcapng
+*.cap
+
+# Python / ML
+__pycache__/
+.venv/
+*.pyc
+.ipynb_checkpoints/
+*.h5
+*.pkl
+
+# Large raw datasets (CSI recordings); keep a small sample if needed
+data/raw/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
